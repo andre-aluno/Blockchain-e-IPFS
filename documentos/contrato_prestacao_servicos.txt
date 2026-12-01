@@ -1,0 +1,14 @@
+CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE DESENVOLVIMENTO DE SOFTWARE
+
+CONTRATANTE: Empresa Alfa Tecnologia Ltda.
+CONTRATADO: Beta Soluções Digitais ME
+
+CLÁUSULA 1 - OBJETO
+O CONTRATADO desenvolverá um painel web de indicadores de vendas para o CONTRATANTE,
+conforme escopo descrito no Anexo I.
+
+CLÁUSULA 2 - PRAZO
+O serviço será entregue em até 60 dias corridos a partir da assinatura.
+
+CLÁUSULA 3 - VALOR E PAGAMENTO
+O valor total é de R$ 18.000,00, pago em 3 parcelas iguais: na assinatura, na entrega do protótipo e na entrega final.

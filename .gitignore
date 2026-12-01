@@ -1,0 +1,6 @@
+node_modules/
+artifacts/
+cache/
+recuperado/
+assinatura.json
+deployment.json
